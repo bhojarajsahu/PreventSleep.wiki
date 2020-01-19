@@ -14,3 +14,5 @@ Or
 
 
 Simply run this application and Enjoy your movie uninterruptedly. 
+
+App Download: https://marketplace.visualstudio.com/items?itemName=BhojarajSahu.PreventSleepForComputer
